@@ -1,0 +1,11 @@
+[
+  {"name": "роза", "price": 250, "image": "rosa.png"},
+  {"name": "лилия", "price": 200, "image": "lily.png"},
+  {"name": "тюльпан", "price": 200, "image": "tulp.png"},
+  {"name": "подсолнух", "price": 200, "image": "sun.png"},
+  {"name": "ромашка", "price": 200, "image": "daisy.png"},
+  {"name": "лотос", "price": 400, "image": "lotus.png"},
+  {"name": "лаванда", "price": 200, "image": "lavender.png"},
+  {"name": "пион", "price": 250, "image": "peon.png"},
+  {"name": "мак", "price": 280, "image": "poppy.png"}
+]
