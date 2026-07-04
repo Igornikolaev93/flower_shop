@@ -1,1 +1,2 @@
 # flower_shop
+Flower Shop — интернет-магазин цветов с интеграцией Telegram-бота и онлайн-оплатой. Разработал полноценное веб-приложение на Flask с REST API, Telegram-бота на aiogram для приёма заказов, систему платежей через ЮKassa и CRM-панель для аналитики. Проект развернут на PythonAnywhere и Replit, использует SQLite и асинхронное взаимодействие. Стек: Python, Flask, aiogram, SQLite, REST API, Webhooks.
